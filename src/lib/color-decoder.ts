@@ -33,6 +33,7 @@ import {
  */
 @Directive({
   selector: '[colorDecoder]',
+  standalone: true,
   host: {
     'aria-live': 'off',
   },
