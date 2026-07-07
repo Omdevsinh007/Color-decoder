@@ -24,8 +24,8 @@ npm install color-decoder
 
 | Package          | Version   |
 | ---------------- | --------- |
-| `@angular/core`  | `^21.2.0` |
-| `@angular/common`| `^21.2.0` |
+| `@angular/core`  | `^22.0.5` |
+| `@angular/common`| `^22.0.5` |
 
 ## Usage
 
@@ -125,6 +125,12 @@ import {
 ## Browser Support
 
 Works in all modern browsers. Uses `OffscreenCanvas` where available, with a `<canvas>` fallback.
+
+## Bugs & Support
+
+If you encounter any issues or have feature requests, please file them on GitHub:
+- [Issue Tracker](https://github.com/Omdevsinh007/Color-decoder/issues)
+- [Repository](https://github.com/Omdevsinh007/Color-decoder)
 
 ## License
 

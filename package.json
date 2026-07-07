@@ -1,12 +1,20 @@
 {
   "name": "color-decoder",
-  "version": "0.0.1",
+  "version": "1.0.1",
   "peerDependencies": {
-    "@angular/common": "^21.2.0",
-    "@angular/core": "^21.2.0"
+    "@angular/common": "^22.0.5",
+    "@angular/core": "^22.0.5"
   },
   "dependencies": {
     "tslib": "^2.3.0"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Omdevsinh007/Color-decoder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Omdevsinh007/Color-decoder/issues"
+  },
+  "homepage": "https://github.com/Omdevsinh007/Color-decoder#readme",
   "sideEffects": false
 }

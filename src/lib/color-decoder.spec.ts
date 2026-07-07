@@ -1,14 +1,13 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TestBed, ComponentFixture } from '@angular/core/testing';
 import { ColorDecoder } from './color-decoder';
 
 @Component({
   imports: [ColorDecoder],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <div class="wrapper">
-      <img
-        src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-      />
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
       <span
         colorDecoder
         [autoApply]="autoApply"
@@ -52,14 +51,12 @@ describe('ColorDecoder directive', () => {
   });
 
   it('should render host content inside the directive element', () => {
-    const span: HTMLElement =
-      fixture.nativeElement.querySelector('[colorDecoder]');
+    const span: HTMLElement = fixture.nativeElement.querySelector('[colorDecoder]');
     expect(span.textContent?.trim()).toBe('overlay');
   });
 
   it('should set aria-live="off" on the host element', () => {
-    const span: HTMLElement =
-      fixture.nativeElement.querySelector('[colorDecoder]');
+    const span: HTMLElement = fixture.nativeElement.querySelector('[colorDecoder]');
     expect(span.getAttribute('aria-live')).toBe('off');
   });
 
